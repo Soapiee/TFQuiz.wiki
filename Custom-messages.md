@@ -17,6 +17,18 @@ If the message is not listed here, there are no intergrated placeholders availab
 | Field  | Available placeholders |
 | --- | --- |
 | `invalid_number_input` | `%input%` |
+| `inventories_saving_error` | `%player%` |
+| `inventories_removing_error` | `%player%` |
+| `settings_error` | `%field%`, `%default_value%` |
+| `invalid_reward_type` | `%game_ID%` |
+| `missing_reward_message` | `%game_ID%` |
+| `missing_vault_hook` | `%game_ID%` |
+| `invalid_reward_number` | `%game_ID%` |
+| `invalid_reward_amount` | `%game_ID%` |
+| `missing_reward` | `%game_ID%` |
+| `invalid_reward_material` | `%game_ID%` |
+| `invalid_reward_item` | `%game_ID%` |
+| `invalid_game_spawn` | `%game_ID%` |
 | `game_force_started` | `%game_ID%` |
 | `game_force_ended` | `%game_ID%` |
 | `game_force_ended_with_winners` | `%game_ID%` |
@@ -49,8 +61,13 @@ If the message is not listed here, there are no intergrated placeholders availab
 | `game_multi_player_broadcast` | `%game_ID%`, `%winners%` |
 | `game_single_player_broadcast` | `%game_ID%`, `%winners%` |
 | `game_no_winner_broadcast` | `%game_ID%` |
+| `game_created` | `%game_ID% |
 | `sign_list_format` | `%game_ID%`, `%sign_ID%` |
 | `sign_added` | `%game_ID%` |
 | `sign_removed` | `%sign_ID%` |
 | `sign_edited` | `%sign_ID%` |
+| `sign_game_id_error` | `%sign_ID%` |
+| `sign_material_error` | `%sign_ID%` |
+| `sign_location_error` | `%sign_ID%` |
+| `sign_created` | `%sign_ID%` |
 | `sign_convo_text_prompt` | `%line_number%` |
