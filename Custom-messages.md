@@ -61,7 +61,7 @@ If the message is not listed here, there are no intergrated placeholders availab
 | `game_multi_player_broadcast` | `%game_ID%`, `%winners%` |
 | `game_single_player_broadcast` | `%game_ID%`, `%winners%` |
 | `game_no_winner_broadcast` | `%game_ID%` |
-| `game_created` | `%game_ID% |
+| `game_created` | `%game_ID%` |
 | `sign_list_format` | `%game_ID%`, `%sign_ID%` |
 | `sign_added` | `%game_ID%` |
 | `sign_removed` | `%sign_ID%` |
