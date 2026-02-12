@@ -1,4 +1,4 @@
-If you need a clean copy, get it [here](https://github.com/Soapiee/TFQuiz/tree/main/core/src/main/resources/language)
+If you need a clean copy, get them here [here](https://github.com/Soapiee/TFQuiz/tree/main/core/src/main/resources/language)
 
 Leave any field blank if you do not want to remove the message: `no_permission: ""`  
 
