@@ -27,7 +27,7 @@ ___
 ### Language
     language: lang_nl
 Default: `lang_en`  
-Valid languages: `lang_en`, `lang_es`
+Valid languages: `lang_en`, `lang_es`, `lang_nl`, `lang_fr`, `lang_de`
 [Added in version 1.5.1]
 
 ___
