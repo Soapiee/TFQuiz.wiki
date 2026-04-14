@@ -1,9 +1,5 @@
 # **TF Quiz Wiki**
 
-<p align="center">
-  <img width="512" height="512" alt="TFQuiz logo" src="https://i.ibb.co/ymjJ7Pb3/TFQuiz-transparent-logo.png" /></p>  
-</p>
-<p align="center">
 Welcome to the True False Quiz plugins Wiki! It covers the plugins commands, permissions and configuration. Use the sidebar on the right to get to where you need to quickly.
 If I have missed anything, or if you have any questions please message me using the support links below.
 </p>  
