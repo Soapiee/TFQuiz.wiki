@@ -1,7 +1,7 @@
 # **TF Quiz Wiki**
 
 <p align="center">
-  <img width="256" height="256" alt="BM logo" src="https://github.com/user-attachments/assets/8d8e1b2c-1e30-40b1-a917-300da8017172" />
+  <img width="512" height="512" alt="TFQuiz logo" src="https://i.ibb.co/ymjJ7Pb3/TFQuiz-transparent-logo.png" /></p>  
 </p>
 <p align="center">
 Welcome to the True False Quiz plugins Wiki! It covers the plugins commands, permissions and configuration. Use the sidebar on the right to get to where you need to quickly.
