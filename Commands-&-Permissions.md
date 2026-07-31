@@ -22,7 +22,8 @@
 | /tf game \<gameID> addPlayer\|removePlayer \<player> | `tfquiz.admin` | Adds\|Removes a player from the game | OP |
 | /tf game \<gameID> setHoloSpawn | `tfquiz.admin` | Sets the hologram spawn location | OP |
 | /tf game \<gameID> info | `tfquiz.admin` | Displays information about that configured game | OP |
-| /tf reload | `tfquiz.reload` | Reloads the plugin | None |
+| /tf version | `tfquiz.version` | Displays the version of the plugin | OP|
+| /tf reload | `tfquiz.reload` | Reloads the plugin. If you use the "confirm" flag at the end of the command, it will bypass the request to confirm a reload and do it instantly. | None |
 |  | `tfquiz.admin.bypassflags` | Allows that player to bypass all arena flags | OP |
 
 # Sign commands
