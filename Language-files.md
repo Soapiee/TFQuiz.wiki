@@ -71,3 +71,4 @@ If the message is not listed here, there are no intergrated placeholders availab
 | `sign_location_error` | `%sign_ID%` |
 | `sign_created` | `%sign_ID%` |
 | `sign_convo_text_prompt` | `%line_number%` |
+| `admin_version` | `%version%` |
