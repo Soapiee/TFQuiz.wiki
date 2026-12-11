@@ -4,6 +4,7 @@
 | /game | `tfquiz.player` | Negate this to remove access to all of the following commands | true |
 |  | `tfquiz.player.*` |  | true |
 | /game list | `tfquiz.player.list` | Lists all the games available, along with its status and player count | true |
+| /game join | `tfquiz.player.join` | Automatically finds a game to join | true |
 | /game join \<ID> | `tfquiz.player.join` | Allows player to join the game | true |
 | /game leave | `tfquiz.player.join` | Allows player to leave the game | true |
 
